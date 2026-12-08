@@ -14,6 +14,7 @@ This repo contains my daily DSA solutions from leetcode, automatically synced us
 | [0053-maximum-subarray](https://github.com/Sonia-Adhikari/LeetCode-DSA-Solutions/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/Sonia-Adhikari/LeetCode-DSA-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Sonia-Adhikari/LeetCode-DSA-Solutions/tree/master/0075-sort-colors) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Sonia-Adhikari/LeetCode-DSA-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Sonia-Adhikari/LeetCode-DSA-Solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sonia-Adhikari/LeetCode-DSA-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Sonia-Adhikari/LeetCode-DSA-Solutions/tree/master/0136-single-number) |
@@ -168,8 +169,14 @@ This repo contains my daily DSA solutions from leetcode, automatically synced us
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Sonia-Adhikari/LeetCode-DSA-Solutions/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Sonia-Adhikari/LeetCode-DSA-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Sonia-Adhikari/LeetCode-DSA-Solutions/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Sonia-Adhikari/LeetCode-DSA-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Sonia-Adhikari/LeetCode-DSA-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
